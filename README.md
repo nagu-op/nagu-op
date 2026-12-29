@@ -17,5 +17,5 @@ You can click the Preview link to take a look at your changes.
  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/></a>
 </div>
 
-
+<div align="left">
  <img align="center" alt="Coding" width="800" src="https://media.giphy.com/media/pVGsAWjzvXcZW4ZBTE/giphy.gif">
